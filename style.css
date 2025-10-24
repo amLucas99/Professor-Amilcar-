@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+body{
+    background-color: #EBE8E8;
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu img{
+    margin: 1em;
+}
+.menu button{
+    background-color: #0CC85A;
+    height: 44px;
+    width: 162px;
+    border-radius: 6px;
+    margin: 1em;
+   font-size: 24px;
+   color: #042B57;
+   font-weight: 700;
+}
+.foto1{
+    position: relative;
+    height: 241px;
+    border-radius: 21px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 3em;
+    
+}
+h1{
+    padding: 1em;
+    font-size: 32px;
+    color: #042B57;
+    line-height: 1.5;
+    letter-spacing: -1px;
+}
+.agendar button{
+    position: relative;
+    background-color: #3D9EF9;
+    height: 50px;
+    width: 356px;
+    color: white;
+    border-radius: 6px;
+    font-size: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.sobre_mim{
+    margin-top: 3em;
+    background-color: white;
+}
+.titulo{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.titulo .texto_sobreMim{
+    margin: 2em;
+    font-size: 20px;
+    color: #042B57;
+}
+.minha_foto{
+    margin-right: 2em;
+}
+.sobreMim{
+    padding: 1em;
+    text-align: justify;
+    font-size: 20px;
+    font-weight: 100;
+    line-height: 1.5;
+}
+.comum{
+    background-color: #B4B1B1;
+    width: 200px;
+    height: 300px;
+    margin: 1em;
+    border-radius: 20px;
+    box-shadow: 10px 10px 15px #2e2e2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.comum img{
+    height: 6em;
+    width: 6em;
+}
+.blocos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1em;
+    margin-bottom: 2em;
+}
+.bloco01,.bloco02 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 1em; 
+}
+.textoAula{
+    margin: 1em 2em;
+    font-size: 30px;
+    color: #042B57;
+    font-weight: 700;
+}
+.comum h2{
+    color: #042B57;
+    text-align: center;
+    font-size: 20px;
+}
+.comum h3{
+    color: #042B57;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 1.5em;
+    font-weight: 100;
+    padding: 0.5em;
+}
+.logosEnsino{
+    padding: 2em;
+}
+.ensino{
+    padding: 1em;
+    font-size: 24px;
+    color: #042B57;
+    display: flex;
+    
+    align-items: center;
+
+}
+.mural{
+    display: none;
+    background-color: #ffff;
+    width: 88vw;
+    padding: 10%;
+}
+
+@media (min-width: 800px){
+  
+    .container{
+        display: flex;
+        gap: 4em;
+    }
+    .foto1{
+        height: 350px;
+        margin: 3em;
+        border-radius: 21px;
+    }
+    .convite{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .sobreMim{
+        margin: 0 15% 0 15%;
+    }
+    .minha_foto img{
+        height: 250px;
+    }
+    .logosEnsino{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .menu{
+        padding: 1em 4em;
+    }
+   
+}
+
+@media (min-width: 1025px){
+    .container_margem{
+        width: 60vw;
+        max-width: 1200px;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+
+    }
+    body{
+        background-image: url(img/Imagem\ do\ WhatsApp\ de\ 2025-10-24\ à\(s\)\ 09.15.04_6bd8d79e.jpg);
+        background-repeat: no-repeat; /* evita repetição */
+        background-position: top;
+        background-size: 100vw 30%;
+    }
+    .foto1{
+        height: 500px;
+        margin: 3em;
+        border-radius: 21px;
+    }
+     .sobre_mim{
+        background-color: #ffffff00;
+        margin-top: 9em;
+        
+    }
+    .container{
+        margin-top: 5em;
+        display: flex;
+        gap: 4em;
+    }
+    .blocos{
+        flex-direction: row;
+        
+    }
+    .bloco01,.bloco02 {
+        flex-wrap: nowrap; 
+         
+    }
+    .mural{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+        scrollbar-width: none;
+        
+    }
+    .mural img{
+        height: 50vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .rodape{
+        margin-top: 5em;
+        width: 95vw;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+}
